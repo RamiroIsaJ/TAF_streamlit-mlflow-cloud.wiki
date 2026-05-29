@@ -39,3 +39,7 @@ En el dataset 1 se incluyen los campos `Smoker` y `Stroker` del dataset 2 para c
 # Modelo de clasificación
 Finalmente se genera un `pipeline` para generar un modelo de árboles de clasificación mediante Mlflow por medio de `dagshub` como lo muestra el repositorio:
 - https://dagshub.com/ramiro.isaj/TAF_herramientas_IA.git
+
+# Despliegue usando Render
+La aplicación ha sido desplegada usando Render y se puede visualizar en el siguiente enlace:
+- https://taf-streamlit-mlflow-cloud.onrender.com/
